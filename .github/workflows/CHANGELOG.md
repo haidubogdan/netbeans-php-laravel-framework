@@ -2,4 +2,4 @@
 
 ## What's changed
 
-- include NB-31 in the package action
+- include NB-32 in the package action
