@@ -36,23 +36,8 @@ jobs:
     needs: create_release 
     strategy:
       matrix:
-        label: [23, 24, 25, 26, 27, 28, 29, 30, 31]
+        label: [28, 29, 30, 31,32]
         include:
-          - label: 23
-            version: 23-2985f1fa57ce0c1877bad0f86d5e5504d65f9286
-            java: 11
-          - label: 24
-            version: 24-6308a54f5ac18a75f460d86cc9bb8d4cc7213564
-            java: 11
-          - label: 25
-            version: 25-0f82d968998b78ef4d323537d1149eb68e747d9a
-            java: 17
-          - label: 26
-            version: 26-81d21190648c8a1bae92bc9cdb0bb9783ae4912f
-            java: 17
-          - label: 27
-            version: 27-312307d41168e81225f112a1365f8706d843e5ea
-            java: 17
           - label: 28
             version: 28-bb4f5c31012229fb1577f019127e203b6925ab33
             java: 17
@@ -64,6 +49,9 @@ jobs:
             java: 21
           - label: 31
             version: 31-f8ac37e0f2434a7f000fbe3360f1a92aa3ea67bc
+            java: 21
+          - label: 32
+            version: 32-fc5046fd498585541bc4319289bacced991054ec
             java: 21
     runs-on: ubuntu-latest
     steps:
